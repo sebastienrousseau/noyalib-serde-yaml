@@ -14,7 +14,7 @@ documentation = "https://docs.rs/noyalib-serde-yaml"
 readme = "README.md"
 keywords = ["yaml", "serde", "serde-yaml", "migration", "compat"]
 categories = ["encoding", "parser-implementations", "config"]
-authors = ["Sebastien Rousseau <sebastian.rousseau@gmail.com>"]
+authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 
 [dependencies]
 # Strict lockstep with the core, per ADR-0005: this crate releases at
