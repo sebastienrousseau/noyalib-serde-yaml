@@ -12,6 +12,22 @@ and versions in strict lockstep with the
 (ADR-0005) — see that repository's `CHANGELOG.md` for release-wide
 notes.
 
+## [Unreleased]
+
+## [v0.0.65] - 2026-12-07
+
+### Changed
+
+- The exact core pin advances to `=0.0.65`. The core now reports a
+  non-printable character in a scalar or comment at the character
+  itself, not where scanning stopped (noyalib #552), and its
+  `validate-schema` feature moves to jsonschema 0.63.
+
+### Dependencies
+
+- GitHub Actions group update (#53).
+- `regex` 1.13.2 in the lockfiles, which jsonschema 0.63 needs.
+
 ## [v0.0.64] - 2026-11-24
 
 ### Changed
