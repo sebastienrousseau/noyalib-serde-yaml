@@ -109,6 +109,10 @@ audited_as = "0.0.57"
 version = "0.0.64"
 audited_as = "0.0.63"
 
+[[unpublished.noyalib-serde-yaml]]
+version = "0.0.65"
+audited_as = "0.0.64"
+
 [[publisher.bumpalo]]
 version = "3.20.3"
 when = "2026-05-22"
@@ -117,9 +121,16 @@ user-login = "fitzgen"
 user-name = "Nick Fitzgerald"
 
 [[publisher.noyalib]]
-version = "0.0.64"
-when = "2026-11-23"
+version = "0.0.65"
+when = "2026-12-08"
 trusted-publisher = "github:sebastienrousseau/noyalib"
+
+[[publisher.serde_json]]
+version = "1.0.157"
+when = "2026-12-07"
+user-id = 3618
+user-login = "dtolnay"
+user-name = "David Tolnay"
 
 [[audits.bytecode-alliance.wildcard-audits.bumpalo]]
 who = "Nick Fitzgerald <fitzgen@gmail.com>"
