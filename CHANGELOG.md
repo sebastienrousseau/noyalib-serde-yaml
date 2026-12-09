@@ -14,6 +14,12 @@ notes.
 
 ## [Unreleased]
 
+### Changed
+
+- serde, serde_core and serde_derive move from 1.0.229, which was
+  yanked upstream, to 1.0.230 in both lockfiles, with cargo-vet delta
+  audits.
+
 ## [v0.0.65] - 2026-12-07
 
 ### Security
